@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    /* General reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: white;
+      color: grey;
+    }
+
+    /* Header */
+    header {
+      background: darkgrey;
+      color:blue;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header nav ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    header nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    header nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    header nav ul li a:hover {
+      color: orange;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    #about {
+      background: white;
+    }
+
+    #projects {
+      background: white;
+    }
+
+    .project-card {
+      background: white;
+      padding: 20px;
+      margin: 15px;
+      display: inline-block;
+      width: 250px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 0.9rem;
+    }
+
+    /* Contact */
+    #contact {
+      background: white;
+    }
+
+    #contact form {
+      max-width: 500px;
+      margin: auto;
+    }
+
+    #contact input, 
+    #contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid grey;
+    }
+
+    #contact button {
+      background: darkgrey;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #contact button:hover {
+      background: orange;
+    }
+
+    /* Footer */
+    footer {
+      background: darkgrey;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a passionate developer skilled in web design, front-end development, 
+      and data-driven solutions. 
+      I enjoy creating clean and user-friendly websites.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Project 1</h3>
+      <p>A cool project description goes here. You can include links too.</p>
+    </div>  
+    <div class="project-card">
+      <h3>Project 2</h3>
+      <p>Another awesome project description here. Highlight your skills.</p>
+    </div>
+    <div class="project-card">
+      <h3>Project 3</h3>
+      <p>This project shows creativity and coding skills.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email ID</p>
+    <p>Contact Number</p>
+    <a href="">LinkedIN</a>
+    <a href="">Github</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Saurish's Portfolio | B.Tech. CSE Student</p>
+  </footer>
+
+</body>
+</html>
